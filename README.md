@@ -42,7 +42,7 @@ This repository holds the plugin's changelog and its public API. The plugin itse
 | **Premium** | Given by permission, by a console command from your web store, bought in game when the season has a price, or by a ticket players can trade. Bought late, it pays every tier already reached |
 | **Fair play** | Blocks placed by players, falling sand, mobs from spawners, the same victim killed again and again or killed from the same address, players away from the keyboard, fishing without moving the camera: none of it counts |
 | **Balance** | `/xpass check` and its dashboard page: on which day each kind of player finishes the season, with and without premium, and how much money the season puts into your economy |
-| **Dashboard** | Seasons, rewards in a grid with the real item icons, missions, every player and their progress, the balance check, and the history of every change with a button to bring a version back. All in XCore's dashboard |
+| **Dashboard** | Seasons, rewards in a grid with the real item icons, missions, every player and their progress, the balance check, and the history of what happened to each pass. All in XCore's dashboard |
 | **Players** | Menus in the family's style, Bedrock forms through Floodgate, placeholders for scoreboards and holograms, a leaderboard, announcements in game and on Discord |
 
 It ships with a season of 50 tiers and 75 missions, in English and French, balanced so that a regular player finishes it on day 28 of 30.
