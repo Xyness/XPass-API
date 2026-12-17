@@ -1,11 +1,11 @@
 # Version
-version: 1.1
+version: 1.1.1
 
 # Update date
-date: 14/12/2026
+date: 17/12/2026
 
 # Update notes
 update-notes:
-- "Every server of a network turns the day over together"
-- "Rewards wait for the right server instead of being lost"
-- "Money over the balance cap is kept for later"
+- "Season files with capitals in their name work everywhere"
+- "A premium pass given by staff stays when the permission goes"
+- "The balance check is right for small mission pools"
