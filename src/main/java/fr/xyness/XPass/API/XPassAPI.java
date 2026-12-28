@@ -45,12 +45,28 @@ public interface XPassAPI {
     void progress(Player player, String name, long amount);
 
     /**
+     * {@link #progress(Player, String, long)}, saying how many missions it moved on: 0 when nothing counted it (no
+     * custom mission of that name today, the player away, in creative, or their pass not loaded yet). New in API
+     * revision 2 ({@link XPassProvider#apiVersion()}); an implementation that does not count answers -1.
+     *
+     * @param player The player.
+     * @param name   The name the custom missions target.
+     * @param amount How much, above 0.
+     * @return A future with the number of missions moved on, completed on the player's thread.
+     */
+    default CompletableFuture<Integer> progressCounted(Player player, String name, long amount) {
+        progress(player, name, amount);
+        return CompletableFuture.completedFuture(-1);
+    }
+
+    /**
      * Gives a player pass XP outside of any mission. Their bonuses do not apply.
      *
      * @param player The player's UUID; they may be offline.
-     * @param xp     The XP to add, at least 1.
+     * @param xp     The XP to add, at least 1, at most the XP of the whole season.
      * @param reason What it is for, kept in the history.
-     * @return Whether the XP was written; {@code false} between two seasons.
+     * @return Whether the XP was written; {@code false} between two seasons, or for more XP than the whole season
+     *         holds (refused, and said in the console: a mistake, a unit read wrong).
      */
     CompletableFuture<Boolean> giveXp(UUID player, long xp, String reason);
 
