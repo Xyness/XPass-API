@@ -3,11 +3,11 @@ plugins {
     id 'maven-publish'
 }
 
-// The API has a version of its own, which is also the tag it is published under: 1.0.0 is the
-// one XPass 1.0 ships with. version.yml is the plugin's changelog, read by its update checker,
+// The API has a version of its own, which is also the tag it is published under: 1.1.0 is the
+// one XPass 1.2 ships with. version.yml is the plugin's changelog, read by its update checker,
 // and carries the plugin's version.
 group = 'com.github.Xyness'
-version = '1.0.0'
+version = '1.1.0'
 
 base { archivesName = 'XPass-API' }
 

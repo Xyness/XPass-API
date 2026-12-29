@@ -7,12 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://celestis.dev/plugins/xpass"><img src="https://img.shields.io/badge/version-1.0-d9a441?style=flat-square&labelColor=24292f" alt="Version 1.0"></a>
-  <a href="https://jitpack.io/#Xyness/XPass-API"><img src="https://img.shields.io/badge/API-1.0.0-57606a?style=flat-square&labelColor=24292f" alt="API 1.0.0"></a>
+  <a href="https://celestis.dev/plugins/xpass"><img src="https://img.shields.io/badge/version-1.2-d9a441?style=flat-square&labelColor=24292f" alt="Version 1.2"></a>
+  <a href="https://jitpack.io/#Xyness/XPass-API"><img src="https://img.shields.io/badge/API-1.1.0-57606a?style=flat-square&labelColor=24292f" alt="API 1.1.0"></a>
   <img src="https://img.shields.io/badge/Paper-1.21.1%2B-57606a?style=flat-square&labelColor=24292f" alt="Paper 1.21.1+">
   <img src="https://img.shields.io/badge/Folia-supported-57606a?style=flat-square&labelColor=24292f" alt="Folia supported">
   <img src="https://img.shields.io/badge/Java-21%2B-57606a?style=flat-square&labelColor=24292f" alt="Java 21+">
-  <a href="https://github.com/Xyness/XCore"><img src="https://img.shields.io/badge/requires-XCore%202.3-4fb3a0?style=flat-square&labelColor=24292f" alt="Requires XCore 2.3"></a>
+  <a href="https://github.com/Xyness/XCore"><img src="https://img.shields.io/badge/requires-XCore%202.4-4fb3a0?style=flat-square&labelColor=24292f" alt="Requires XCore 2.4"></a>
 </p>
 
 <p align="center">
@@ -69,7 +69,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'com.github.Xyness:XPass-API:1.0.0'
+    compileOnly 'com.github.Xyness:XPass-API:1.1.0'
 }
 ```
 
@@ -90,7 +90,7 @@ dependencies {
     <dependency>
         <groupId>com.github.Xyness</groupId>
         <artifactId>XPass-API</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
